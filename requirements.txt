@@ -1,0 +1,14 @@
+# Python 3.11. 코드가 직접 쓰는 패키지만 적는다.
+pandas==2.3.3
+numpy==2.4.6
+pyarrow==26.0.1               # parquet 읽기·쓰기
+openpyxl==3.1.5               # 퇴장방지의약품 목록 등 엑셀 읽기
+duckdb==2.0.1                 # 0단계 사용량 원자료 집계
+holidays==0.110               # 1단계 영업일 수 변수
+scipy==1.17.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+statsforecast==2.1.1
+mlforecast==1.1.0
+matplotlib==3.11.2            # 보고서·블로그 그림
+ipykernel==7.4.0              # notebooks/ 실행
